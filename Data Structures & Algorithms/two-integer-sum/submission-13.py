@@ -1,0 +1,12 @@
+class Solution:
+    def twoSum(self, nums: List[int], target: int) -> List[int]:
+        dict={}
+
+        for i,n in enumerate(nums):
+            diff=target-nums[i]
+            if diff in dict:
+                return [dict.get(diff),i]
+            dict[n]=i
+        
+
+        
